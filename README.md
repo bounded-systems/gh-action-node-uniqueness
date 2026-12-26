@@ -8,8 +8,7 @@ This repository is a **placeholder**. The description above states the intent; n
 working code exists here yet.
 
 It had **no commits and no default branch** until 2026-08-01, when the org Claude
-harness rollout (.github-private#226)
-wrote the first ones. That rollout opens a draft PR per repo, which requires a
+harness rollout wrote the first ones. That rollout opens a draft PR per repo, which requires a
 base branch — with none present, its working branch `claude/adopt-org-harness`
 became this repository's default branch instead, and PR creation failed.
 
